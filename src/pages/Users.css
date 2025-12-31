@@ -1,0 +1,136 @@
+.users-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.users-header {
+  margin-bottom: 32px;
+}
+
+.users-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0 0 8px 0;
+}
+
+.users-subtitle {
+  font-size: 16px;
+  color: #718096;
+  margin: 0;
+}
+
+.users-error {
+  background-color: #fed7d7;
+  color: #c53030;
+  padding: 16px 20px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #fc8181;
+}
+
+.users-error p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.users-error button {
+  padding: 8px 16px;
+  background: #c53030;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.users-error button:hover {
+  background: #9b2c2c;
+}
+
+.users-search-container {
+  margin-bottom: 24px;
+}
+
+.users-search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 500px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 16px;
+  color: #718096;
+  pointer-events: none;
+}
+
+.users-search-input {
+  width: 100%;
+  padding: 12px 16px 12px 44px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a202c;
+  background: white;
+  transition: all 0.2s;
+  outline: none;
+}
+
+.users-search-input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.users-search-input::placeholder {
+  color: #a0aec0;
+}
+
+.search-clear-button {
+  position: absolute;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #718096;
+  transition: color 0.2s;
+  border-radius: 4px;
+}
+
+.search-clear-button:hover {
+  color: #2d3748;
+  background-color: #f7fafc;
+}
+
+.search-results-info {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #718096;
+  font-weight: 500;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .users-header h1 {
+    font-size: 24px;
+  }
+
+  .users-subtitle {
+    font-size: 14px;
+  }
+
+  .users-search-wrapper {
+    max-width: 100%;
+  }
+}
+
